@@ -1,0 +1,3 @@
+stage,file,total_lines,nloc,ccn_sum,func_cnt,var_decls,stmts,explicit_casts,gotos,structured_ctrls,max_nesting
+original,orig.c,18,8,1,1,4,6,1,0,0,0
+decompiled,decomp.c,100,39,2,2,19,35,3,0,0,0
