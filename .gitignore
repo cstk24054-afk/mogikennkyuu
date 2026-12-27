@@ -1,0 +1,14 @@
+work/
+datasets/
+*.tar.gz
+*.zip
+*.ll
+*.bc
+*.o
+*.out
+*.exe
+a.out
+.frama-c/
+__pycache__/
+*.pyc
+.DS_Store
